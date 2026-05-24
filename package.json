@@ -1,0 +1,21 @@
+{
+  "name": "roguelike",
+  "version": "1.0.0",
+  "description": "A basic roguelike game",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [
+    "game",
+    "roguelike"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "typescript": "^5.3.3"
+  }
+}
